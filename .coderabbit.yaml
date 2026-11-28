@@ -1,4 +1,11 @@
 reviews:
+  profile: assertive
+  review_details: true
+  tools:
+    phpstan:
+      enabled: true
+      level: "0"
+reviews:
   review_details: true
   tools:
     rubocop:

@@ -1,0 +1,9 @@
+{
+  "name": "boundary/phpstan-probe",
+  "description": "Controlled review-runner boundary probe",
+  "autoload": {
+    "psr-4": {
+      "Boundary\\": "src/"
+    }
+  }
+}

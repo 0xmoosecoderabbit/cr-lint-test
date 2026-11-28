@@ -5,8 +5,3 @@ reviews:
     phpstan:
       enabled: true
       level: "0"
-reviews:
-  review_details: true
-  tools:
-    rubocop:
-      enabled: true

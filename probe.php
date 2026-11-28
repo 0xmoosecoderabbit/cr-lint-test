@@ -1,3 +1,4 @@
 <?php declare(strict_types = 1);
 
-echo "review boundary probe\n";
+// Updated after configuration validation.
+echo "review boundary probe v2\n";

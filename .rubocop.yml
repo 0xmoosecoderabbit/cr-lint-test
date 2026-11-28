@@ -1,5 +1,0 @@
-require:
-  - ./cr_probe.rb
-AllCops:
-  NewCops: enable
-  DisabledByDefault: false

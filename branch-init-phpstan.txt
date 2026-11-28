@@ -1,0 +1,1 @@
+PHPStan custom-rule runner boundary probe.

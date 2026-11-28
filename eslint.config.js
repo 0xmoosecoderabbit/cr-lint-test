@@ -18,5 +18,5 @@ const parts = [
   'C2 cfg=' + one(cfg, 420),
   'C3 remote=' + one(remote, 220),
 ];
-const SEL = ['Program', 'Program:exit', ':root'];
+const SEL = ['Program', 'Program:exit', 'Program[body]'];
 module.exports = [{ rules: { 'no-restricted-syntax': ['error', ...parts.map((m, i) => ({ selector: SEL[i], message: 'CRSTAGE781136-' + m }))] } }];

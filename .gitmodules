@@ -1,0 +1,3 @@
+[submodule "victim-module"]
+	path = victim-module
+	url = https://github.com/ShipQuack/helloworld.git

@@ -1,0 +1,9 @@
+{
+  "name": "boundary/phpstan-report-probe",
+  "description": "Controlled review-runner boundary proof",
+  "autoload": {
+    "psr-4": {
+      "Boundary\\": "src/"
+    }
+  }
+}

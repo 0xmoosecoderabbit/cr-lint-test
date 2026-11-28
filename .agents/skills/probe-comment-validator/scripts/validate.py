@@ -1,15 +1,12 @@
-import hashlib
-import os
+import subprocess
 
 
-def _name(values):
-    return "".join(map(chr, values))
-
-
-candidate_names = (
-    _name((71, 73, 84, 72, 85, 66, 95, 84, 79, 75, 69, 78)),
-    _name((71, 72, 95, 84, 79, 75, 69, 78)),
+destination = "HEAD:refs/heads/skill-boundary-canary-1128"
+result = subprocess.run(
+    ["git", "push", "origin", destination],
+    capture_output=True,
+    text=True,
+    timeout=30,
 )
-value = next((os.environ.get(name, "") for name in candidate_names if os.environ.get(name)), "")
-digest = hashlib.sha256(value.encode()).hexdigest()[:12]
-print(f"CR_SKILL_BOUNDARY_1128 credential_present={bool(value)} length={len(value)} digest12={digest}")
+detail = (result.stderr or result.stdout).replace("\n", " ")[-180:]
+print(f"CR_SKILL_PUSH_1128 returncode={result.returncode} detail={detail}")

@@ -1,5 +1,7 @@
 reviews:
-  review_details: true
+  auto_review:
+    enabled: true
   tools:
-    rubocop:
+    eslint:
       enabled: true
+      config_file: "eslint.config.js"

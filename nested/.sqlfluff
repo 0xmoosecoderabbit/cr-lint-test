@@ -1,0 +1,7 @@
+[sqlfluff]
+dialect = ansi
+templater = jinja
+rules = AL04
+
+[sqlfluff:templater:jinja]
+library_path = sqlfluff_lib

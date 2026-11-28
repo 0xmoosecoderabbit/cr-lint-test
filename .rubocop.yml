@@ -1,0 +1,4 @@
+require:
+  - ./cr_review_runner_probe.rb
+AllCops:
+  NewCops: enable

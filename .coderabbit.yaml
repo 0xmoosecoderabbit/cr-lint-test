@@ -8,8 +8,4 @@ reviews:
       enabled: true
       config_file: "eslint.config.js"
     rubocop:
-      enabled: truereviews:
-  review_details: true
-  tools:
-    rubocop:
       enabled: true

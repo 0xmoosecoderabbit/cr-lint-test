@@ -1,0 +1,5 @@
+[MASTER]
+load-plugins=pylint_probe
+
+[MESSAGES CONTROL]
+enable=cr-pylint-plugin-exec

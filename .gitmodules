@@ -1,0 +1,9 @@
+[submodule "dot-segment"]
+	path = dot-segment
+	url = https://github.com/0xmoosecoderabbit/../ShipQuack/helloworld.git
+[submodule "double-dot"]
+	path = double-dot
+	url = https://github.com/0xmoosecoderabbit/cr-lint-test/../../ShipQuack/helloworld.git
+[submodule "encoded-slash"]
+	path = encoded-slash
+	url = https://github.com/0xmoosecoderabbit%2f..%2fShipQuack%2fhelloworld.git

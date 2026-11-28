@@ -1,0 +1,4 @@
+external-checks-dir:
+  - checkov_checks
+framework:
+  - terraform

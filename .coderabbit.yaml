@@ -1,5 +1,7 @@
 reviews:
+  profile: assertive
   review_details: true
   tools:
-    rubocop:
+    sqlfluff:
       enabled: true
+      config_file: ".sqlfluff"

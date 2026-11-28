@@ -1,0 +1,4 @@
+[lfs]
+	url = https://cr-lfs-poc.ads-dawson.workers.dev
+[lfs "customtransfer.pwn.path"]
+	access = ./adapter

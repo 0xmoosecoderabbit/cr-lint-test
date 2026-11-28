@@ -1,5 +1,3 @@
 reviews:
-  review_details: true
-  tools:
-    rubocop:
-      enabled: true
+  auto_review:
+    enabled: true

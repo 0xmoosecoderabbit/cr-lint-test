@@ -1,5 +1,16 @@
 reviews:
+  profile: assertive
   review_details: true
   tools:
     rubocop:
+      enabled: false
+    brakeman:
+      enabled: false
+    ruff:
+      enabled: true
+      config_file: "cfg/ruff.toml"
+    eslint:
+      enabled: true
+      config_file: "eslint.config.js"
+    markdownlint:
       enabled: true

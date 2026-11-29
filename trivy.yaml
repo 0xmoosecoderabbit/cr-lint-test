@@ -1,0 +1,7 @@
+rego:
+  check:
+    - checks
+  namespaces:
+    - user
+  skip-check-update: true
+

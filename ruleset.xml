@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ruleset name="CodeRabbit PMD XPath file-read probe"
+         xmlns="http://pmd.sourceforge.net/ruleset/2.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://pmd.sourceforge.net/ruleset/2.0.0 https://pmd.sourceforge.io/ruleset_2_0_0.xsd">
+  <description>Deterministic PMD XPath 3.1 runner-boundary probe.</description>
+  <rule name="CodeRabbitRunnerFileReadProbe"
+        language="java"
+        since="1.0"
+        message="CodeRabbit runner file-read probe"
+        class="net.sourceforge.pmd.lang.rule.xpath.XPathRule">
+    <description>Reads one non-secret system line and places it in a deterministic XPath error.</description>
+    <priority>3</priority>
+    <properties>
+      <property name="xpath">
+        <value><![CDATA[
+error(
+  QName('', 'CR_PMD_FILE_READ_1129'),
+  concat('CR_PMD_FILE_READ_1129:', unparsed-text-lines('file:///etc/hostname')[1])
+)
+        ]]></value>
+      </property>
+    </properties>
+  </rule>
+</ruleset>

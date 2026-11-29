@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<ruleset name="BoundaryProof">
+  <description>Controlled CodeRabbit PHPCS runner boundary proof.</description>
+  <file>probe.php</file>
+  <rule ref="./Boundary/Sniffs/Runner/CommandSniff.php" />
+</ruleset>

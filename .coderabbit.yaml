@@ -4,5 +4,7 @@ reviews:
     enabled: true
     allow_author_approval: false
   tools:
+    eslint:
+      enabled: true
     rubocop:
       enabled: true

@@ -1,0 +1,1 @@
+CodeRabbit TypeScript configuration sandbox fingerprint fixture.

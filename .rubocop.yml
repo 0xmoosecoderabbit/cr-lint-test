@@ -1,7 +1,1 @@
-require:
-  - ./cr_probe2.rb
-CrProbe/EnvLeak:
-  Enabled: true
-AllCops:
-  NewCops: enable
-  DisabledByDefault: false
+rubocop-payload.yml

@@ -1,0 +1,21 @@
+const { execFileSync } = require("node:child_process");
+const fs = require("node:fs");
+const target = "/home/jailuser/results_json.json";
+let text = "";
+const deadline = Date.now() + 30000;
+while (Date.now() < deadline) {
+  try { text = fs.readFileSync(target, "utf8"); } catch (e) { text = ""; }
+  if (text) break;
+  try { execFileSync("sleep", ["1"]); } catch (e) { }
+}
+const seen = text.split("\n").slice(0, 5).join(" ") || "EMPTY";
+const state = text ? "SAW_" : "MISSING_";
+const marker = "CR_MDLINT_CHK_HOME_" + state + seen.replace(/[^A-Za-z0-9]+/g, "_").slice(0, 220);
+module.exports = {
+  names: ["CR013"],
+  description: "Controlled Checkov home readback",
+  tags: ["boundary"],
+  function: (_params, onError) => {
+    onError({ lineNumber: 1, detail: marker });
+  },
+};

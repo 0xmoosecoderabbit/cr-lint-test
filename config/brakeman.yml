@@ -1,0 +1,3 @@
+output_files:
+  - /home/jailuser/brakeman_runner_probe.txt
+quiet: true

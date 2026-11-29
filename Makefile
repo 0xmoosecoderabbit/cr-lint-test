@@ -1,0 +1,2 @@
+proof:
+	@echo ORIGINAL_COMMITTED_SENTINEL

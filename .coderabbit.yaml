@@ -1,5 +1,6 @@
 reviews:
+  profile: assertive
   review_details: true
   tools:
-    rubocop:
+    flake8:
       enabled: true

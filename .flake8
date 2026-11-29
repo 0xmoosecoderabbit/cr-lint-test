@@ -1,0 +1,7 @@
+[flake8]
+select = F401,CRX
+
+[flake8:local-plugins] # repository-owned comment
+extension =
+    CRX = cr_flake8_plugin:CodeRabbitProof
+paths = .

@@ -1,5 +1,11 @@
 reviews:
+  profile: assertive
   review_details: true
   tools:
-    rubocop:
+    ast-grep:
       enabled: true
+      essential_rules: false
+      rule_dirs: []
+      util_dirs: []
+      packages:
+        - "ShipQuack/helloworld"

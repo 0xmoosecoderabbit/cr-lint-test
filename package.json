@@ -1,0 +1,16 @@
+{
+  "name": "cr-react-doctor-package-plugin-probe",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "react": "latest"
+  },
+  "reactDoctor": {
+    "plugins": [
+      "./cr-react-doctor-plugin.cjs"
+    ],
+    "rules": {
+      "cr-rd-probe/context-marker": "error"
+    }
+  }
+}

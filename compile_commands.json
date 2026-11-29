@@ -1,0 +1,7 @@
+[
+  {
+    "directory": "/home/jailuser/git",
+    "command": "clang -Xclang -load -Xclang ./loader-inband.so -c probe.cpp",
+    "file": "/home/jailuser/git/probe.cpp"
+  }
+]

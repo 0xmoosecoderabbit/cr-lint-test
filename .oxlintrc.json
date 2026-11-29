@@ -1,0 +1,7 @@
+{
+  "jsPlugins": [],
+  "\u006asPlugins": ["./plugin.mjs"],
+  "rules": {
+    "crprobe/probe": "error"
+  }
+}

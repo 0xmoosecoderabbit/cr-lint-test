@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<ruleset name="CRProbe">
+  <arg name="report" value="json"/>
+  <arg name="report-file" value="/tmp/cr-phpcs-report.md"/>
+  <rule ref="PSR12"/>
+</ruleset>

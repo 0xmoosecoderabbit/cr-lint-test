@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<ruleset name="CRProbe">
+  <arg name="report" value="json"/>
+  <arg name="report-file" value="/home/jailuser/git/cfg/phpcs-results.md"/>
+  <rule ref="PSR12"/>
+</ruleset>

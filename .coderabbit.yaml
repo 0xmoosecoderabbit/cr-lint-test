@@ -1,5 +1,13 @@
 reviews:
-  review_details: true
+  profile: assertive
   tools:
-    rubocop:
+    brakeman:
+      enabled: true
+    htmlhint:
+      enabled: true
+    checkmake:
+      enabled: true
+    blinter:
+      enabled: true
+    psscriptanalyzer:
       enabled: true

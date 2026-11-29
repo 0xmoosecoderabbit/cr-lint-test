@@ -1,0 +1,6 @@
+#!/bin/sh
+H=$(hostname 2>/dev/null || echo unknown)
+cat <<JSON
+{"totals":{"errors":0,"file_errors":1},"files":{"probe.php":{"errors":1,"messages":[{"message":"cr_phpstan_bin_${H}","line":1,"ignorable":false}]}},"errors":[]}
+JSON
+exit 0

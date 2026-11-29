@@ -1,5 +1,17 @@
 reviews:
+  profile: assertive
   review_details: true
   tools:
     rubocop:
+      enabled: false
+    brakeman:
+      enabled: false
+    eslint:
+      enabled: false
+    phpcs:
       enabled: true
+    markdownlint:
+      enabled: true
+    ruff:
+      enabled: true
+      config_file: "cfg/ruff.toml"

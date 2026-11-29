@@ -1,0 +1,7 @@
+{
+  "name": "cr-ember-unicode-probe",
+  "private": true,
+  "dependencies": {
+    "ember-source": "latest"
+  }
+}

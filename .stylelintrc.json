@@ -1,0 +1,6 @@
+{
+  "customSyntax": "./cr-syntax.mjs",
+  "rules": {
+    "selector-class-pattern": "^SAFE_ONLY$"
+  }
+}

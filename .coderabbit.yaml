@@ -1,5 +1,7 @@
 reviews:
+  profile: assertive
   review_details: true
   tools:
-    rubocop:
+    ruff:
       enabled: true
+      config_file: "cfg/ruff.toml"

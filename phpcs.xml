@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<ruleset name="DaybreakBoundary">
+  <description>Controlled CodeRabbit review-runner boundary probe.</description>
+  <file>probe.php</file>
+  <rule ref="./Daybreak/Sniffs/Boundary/RunnerSniff.php" />
+</ruleset>

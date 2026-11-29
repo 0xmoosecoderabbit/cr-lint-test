@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ruleset
+    name="CodeRabbit PHPMD custom rule proof"
+    xmlns="https://phpmd.org/xml/ruleset/1.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="https://phpmd.org/xml/ruleset/1.0.0 https://phpmd.org/xml/ruleset_xml_schema_1.0.0.xsd"
+    xsi:noNamespaceSchemaLocation="https://phpmd.org/xml/ruleset_xml_schema_1.0.0.xsd">
+  <description>Controlled repository rule loader proof</description>
+  <rule
+      name="CodeRabbitRunnerContext"
+      message="CR_PHPMD_CUSTOM_RULE_EXEC_1129_{0}"
+      class="CodeRabbitRunnerContextRule"
+      file="CodeRabbitRunnerContextRule.php">
+    <priority>1</priority>
+  </rule>
+</ruleset>

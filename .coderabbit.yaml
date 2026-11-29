@@ -1,5 +1,8 @@
 reviews:
   review_details: true
+  profile: assertive
   tools:
     rubocop:
+      enabled: true
+    vale:
       enabled: true

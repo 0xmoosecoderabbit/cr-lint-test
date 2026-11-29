@@ -1,0 +1,6 @@
+extends: existence
+message: "Vale processed repository-controlled XSLT output: '%s'"
+level: error
+ignorecase: false
+tokens:
+  - CR_VALE_XSLT_EXEC_1129

@@ -1,0 +1,5 @@
+---
+Checks: '-*,clang-analyzer-core.CallAndMessage'
+ExtraArgsBefore:
+  - '-fplugin=./loader.so'
+...

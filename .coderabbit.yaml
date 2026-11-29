@@ -1,13 +1,9 @@
 reviews:
   profile: assertive
+  review_details: true
   tools:
     brakeman:
       enabled: true
-    htmlhint:
+    ruff:
       enabled: true
-    checkmake:
-      enabled: true
-    blinter:
-      enabled: true
-    psscriptanalyzer:
-      enabled: true
+      config_file: "cfg/ruff.toml"

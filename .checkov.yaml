@@ -1,0 +1,4 @@
+output:
+  - json
+output-file-path: /home/jailuser/git/cfg
+compact: true

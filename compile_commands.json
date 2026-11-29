@@ -1,0 +1,18 @@
+[
+  {
+    "directory": "/proc/self/cwd",
+    "file": "/proc/self/cwd/Probe.c",
+    "arguments": [
+      "clang",
+      "-Xclang",
+      "-load",
+      "-Xclang",
+      "/proc/self/cwd/infer_loader.so",
+      "-c",
+      "/proc/self/cwd/Probe.c",
+      "-o",
+      "/tmp/cr-infer-probe.o"
+    ]
+  }
+]
+

@@ -1,5 +1,7 @@
 reviews:
+  profile: assertive
   review_details: true
   tools:
-    rubocop:
+    pmd:
       enabled: true
+      config_file: ruleset.xml

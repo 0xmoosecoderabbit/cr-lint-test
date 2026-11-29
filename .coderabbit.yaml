@@ -1,5 +1,4 @@
 reviews:
-  review_details: true
   tools:
-    rubocop:
+    psscriptanalyzer:
       enabled: true

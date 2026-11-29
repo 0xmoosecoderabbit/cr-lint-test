@@ -1,5 +1,6 @@
 reviews:
   review_details: true
+  profile: assertive
   tools:
-    rubocop:
+    stylelint:
       enabled: true

@@ -1,5 +1,16 @@
 reviews:
+  profile: assertive
   review_details: true
   tools:
     rubocop:
+      enabled: false
+    brakeman:
+      enabled: false
+    eslint:
+      enabled: false
+    phpcs:
+      enabled: false
+    checkov:
+      enabled: true
+    markdownlint:
       enabled: true

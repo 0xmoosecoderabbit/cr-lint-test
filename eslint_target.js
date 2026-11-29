@@ -1,0 +1,1 @@
+const eslintTargetValue = 1;

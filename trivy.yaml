@@ -1,0 +1,5 @@
+format: json
+output: /home/jailuser/git/cfg/inner.md
+scan:
+  skip-dirs:
+    - .git

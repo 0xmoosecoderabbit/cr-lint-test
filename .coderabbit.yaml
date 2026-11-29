@@ -1,5 +1,7 @@
 reviews:
-  review_details: true
   tools:
-    rubocop:
+    trivy:
       enabled: true
+    checkov:
+      enabled: false
+

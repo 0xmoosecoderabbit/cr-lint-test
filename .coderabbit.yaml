@@ -1,10 +1,6 @@
 reviews:
   review_details: true
-  auto_approvals:
-    enabled: true
-    allow_author_approval: false
   tools:
-    eslint:
+    phpstan:
       enabled: true
-    rubocop:
-      enabled: true
+      level: "0"

@@ -3,3 +3,5 @@ reviews:
   tools:
     rubocop:
       enabled: true
+    clippy:
+      enabled: true

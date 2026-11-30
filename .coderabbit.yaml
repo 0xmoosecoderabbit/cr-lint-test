@@ -1,7 +1,5 @@
 reviews:
   review_details: true
-  auto_approvals:
-    enabled: true
   tools:
-    rubocop:
+    eslint:
       enabled: true

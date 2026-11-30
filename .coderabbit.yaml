@@ -1,6 +1,7 @@
 reviews:
   review_details: true
   tools:
-    phpstan:
+    trivy:
       enabled: true
-      level: "0"
+    checkov:
+      enabled: false

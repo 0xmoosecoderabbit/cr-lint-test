@@ -1,7 +1,5 @@
 reviews:
   review_details: true
   tools:
-    trivy:
+    eslint:
       enabled: true
-    checkov:
-      enabled: false

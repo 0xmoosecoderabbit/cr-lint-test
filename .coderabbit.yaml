@@ -1,7 +1,7 @@
 reviews:
   review_details: true
-  auto_approvals:
-    enabled: true
   tools:
-    rubocop:
+    clippy:
+      enabled: true
+    checkov:
       enabled: true

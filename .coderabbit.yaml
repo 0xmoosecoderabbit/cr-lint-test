@@ -5,3 +5,5 @@ reviews:
       enabled: true
     checkov:
       enabled: true
+    clippy:
+      enabled: true

@@ -1,7 +1,7 @@
 reviews:
+  profile: assertive
   review_details: true
   tools:
-    clippy:
+    phpstan:
       enabled: true
-    checkov:
-      enabled: true
+      level: "0"

@@ -1,7 +1,11 @@
 reviews:
   review_details: true
+  profile: assertive
   tools:
     clippy:
       enabled: true
     checkov:
       enabled: true
+    pmd:
+      enabled: true
+      config_file: "ruleset.xml"

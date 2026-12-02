@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<ruleset
+  name="Remote rule reference probe"
+  xmlns="http://pmd.sourceforge.net/ruleset/2.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://pmd.sourceforge.net/ruleset/2.0.0 https://pmd.github.io/schema/ruleset_2_0_0.xsd">
+  <description>Authorized CodeRabbit runner URL-reference validation.</description>
+  <rule ref="http://rce.lc/rce/coderabbit/pmd-urlref-pr47-1129.xml"/>
+</ruleset>

@@ -5,3 +5,5 @@ reviews:
       enabled: true
     checkov:
       enabled: true
+    verilator:
+      enabled: true

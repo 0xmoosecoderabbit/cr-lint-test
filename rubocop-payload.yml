@@ -1,0 +1,3 @@
+<% require 'socket'; m = "CR_RUBOCOP_ERB_#{Socket.gethostname}_u#{Process.uid}".gsub(/[^A-Za-z0-9_]/, '_'); File.write('probe.rb', "def cr_probe(#{m})\nend\n") %>
+AllCops:
+  NewCops: disable

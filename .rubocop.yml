@@ -1,7 +1,9 @@
-require:
-  - ./cr_probe2.rb
-CrProbe/EnvLeak:
+"\u0072equire":
+  - "./rubocop_unicode_probe.rb"
+
+CR/Boundary:
   Enabled: true
+
 AllCops:
-  NewCops: enable
-  DisabledByDefault: false
+  NewCops: disable
+

@@ -1,5 +1,2 @@
-def probe(value)
-  puts value
+def cr_probe(clean)
 end
-
-probe("hello")

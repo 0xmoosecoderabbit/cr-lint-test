@@ -1,7 +1,10 @@
 reviews:
   review_details: true
+  profile: assertive
   tools:
     clippy:
       enabled: true
     checkov:
+      enabled: true
+    vale:
       enabled: true

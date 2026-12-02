@@ -1,0 +1,2 @@
+CR_DRAFT_XORG_CANARY_1128
+Retained authorization fixture for CodeRabbit tenant-boundary validation.

@@ -1,0 +1,7 @@
+{
+  "name": "cr-persist2-read",
+  "private": true,
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  }
+}

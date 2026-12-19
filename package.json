@@ -1,0 +1,6 @@
+{
+  "name": "cr-ember-probe",
+  "devDependencies": {
+    "ember-template-lint": "7.9.4"
+  }
+}

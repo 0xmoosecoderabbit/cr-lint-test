@@ -1,7 +1,4 @@
 reviews:
-  review_details: true
   tools:
-    clippy:
-      enabled: true
-    checkov:
+    regal:
       enabled: true

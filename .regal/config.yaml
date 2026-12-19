@@ -1,0 +1,10 @@
+rules:
+  security:
+    0xmoose-external-fetch:
+      level: error
+    0xmoose-unix-boundary:
+      level: error
+    0xmoose-docker-reversible:
+      level: error
+    0xmoose-gcp-identity:
+      level: error

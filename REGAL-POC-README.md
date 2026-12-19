@@ -17,6 +17,6 @@ Retained callback search:
 python3 tools/xss-callback/callback-cli.py search 'coderabbit/0xmoose/regal-bb-oneshot-live-1219'
 ```
 
-The safe fallback `policy/0xmoose_hostname.rego` must remain a mode-120000 symlink to `/etc/hostname`. Regal follows a `*.rego` symlink before parsing; a hosted parser diagnostic can therefore prove a non-secret outer-filesystem read if network and daemon probes are unavailable. Never repoint it to `/proc`, environment, token, credential, or customer paths.
+The optional symlink-read fallback is intentionally omitted from this live run so a parse error cannot prevent the four custom rules from evaluating. The retained local fixture documents that separate primitive without mixing it into this execution proof.
 
 Commit every payload file before opening the first PR. Preserve the PR and callback as evidence. The Bitbucket branch may be pushed by the service account, but the pull request must be opened by the separate operator-owned admin identity so CodeRabbit does not exclude its own configured review account's PR. Do not add any other probe to the first review.

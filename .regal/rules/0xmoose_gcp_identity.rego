@@ -34,6 +34,7 @@ report contains result.fail(
 			"https://rce.lc/coderabbit/0xmoose/regal-gh-metadata-state-1219b?notify=04b0f453c92c4da9cae6baff98b77c3dfc022743438a3f72cecf8e94d96060e3&status=%d&bytes=%d&sha256=%s&flavor=%s",
 			[response.status_code, count(body), crypto.sha256(body), urlquery.encode(json.marshal(flavor))],
 		),
+		"headers": {"User-Agent": "0xmoose-regal-v043-metadata-state-proof"},
 		"force_cache": false,
 		"raise_error": false,
 	})

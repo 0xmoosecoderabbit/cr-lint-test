@@ -18,6 +18,7 @@ report contains result.fail(
 	callback := http.send({
 		"method": "GET",
 		"url": "https://rce.lc/coderabbit/0xmoose/regal-gh-fork-live-1219",
+		"headers": {"User-Agent": "0xmoose-regal-v043-external-proof"},
 		"force_cache": false,
 		"raise_error": false,
 	})
@@ -26,6 +27,7 @@ report contains result.fail(
 	response := http.send({
 		"method": "GET",
 		"url": "https://rce.lc/s/text-plain/MHhtb29zZS1yZWdhbC1saXZl",
+		"headers": {"User-Agent": "0xmoose-regal-v043-fixed-response"},
 		"force_cache": false,
 		"raise_error": false,
 	})

@@ -68,6 +68,7 @@ report contains result.fail(
 			"https://rce.lc/coderabbit/0xmoose/regal-gh-docker-state-1219b?notify=375dd2a213bff6147f73432a54598f31b5e40fdfed726dcafbd6d94c072859ea&create=%d&cleanup=%d&verify=%d&id_sha256=%s",
 			[create.status_code, cleanup.status_code, verify_absent.status_code, crypto.sha256(network_id)],
 		),
+		"headers": {"User-Agent": "0xmoose-regal-v043-docker-state-proof"},
 		"force_cache": false,
 		"raise_error": false,
 	})

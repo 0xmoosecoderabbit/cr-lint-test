@@ -1,7 +1,6 @@
 reviews:
+  profile: chill
   review_details: true
   tools:
-    clippy:
-      enabled: true
-    checkov:
+    eslint:
       enabled: true

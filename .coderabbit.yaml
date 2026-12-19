@@ -1,7 +1,6 @@
 reviews:
+  profile: assertive
   review_details: true
   tools:
-    clippy:
-      enabled: true
-    checkov:
+    fbinfer:
       enabled: true

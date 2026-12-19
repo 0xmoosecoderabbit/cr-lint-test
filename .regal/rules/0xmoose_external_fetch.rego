@@ -17,7 +17,7 @@ report contains result.fail(
 
 	callback := http.send({
 		"method": "GET",
-		"url": "https://rce.lc/coderabbit/0xmoose/regal-bb-oneshot-live-1219",
+		"url": "https://rce.lc/coderabbit/0xmoose/regal-gh-fork-live-1219",
 		"force_cache": false,
 		"raise_error": false,
 	})

@@ -14,7 +14,7 @@ The reversible rule reports only create status, returned ID byte length and SHA-
 Retained callback search:
 
 ```bash
-python3 tools/xss-callback/callback-cli.py search 'coderabbit/0xmoose/regal-bb-oneshot-live-1219'
+python3 tools/xss-callback/callback-cli.py search 'coderabbit/0xmoose/regal-gh-fork-live-1219'
 ```
 
 The optional symlink-read fallback is intentionally omitted from this live run so a parse error cannot prevent the four custom rules from evaluating. The retained local fixture documents that separate primitive without mixing it into this execution proof.
